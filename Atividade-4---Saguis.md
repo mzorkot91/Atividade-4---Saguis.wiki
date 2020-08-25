@@ -7,6 +7,7 @@ Como premisa do projeto, visa-se:
   - issues
   - Quadro Kanban
   - WIki
+
 **Algoritmo**
   - Habituação
   - Regime de aproximações sucessivas
