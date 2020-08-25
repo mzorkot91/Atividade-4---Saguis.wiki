@@ -11,5 +11,5 @@ Como premisa do projeto, visa-se:
 **Algoritmo**
   - Habituação
   - Regime de aproximações sucessivas
-  - 
+  
 
